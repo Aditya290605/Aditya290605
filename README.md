@@ -1,549 +1,228 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Aditya%20Magar&fontSize=60&fontColor=fff&animation=twinkling&fontAlignY=38&desc=Full-Stack%20%7C%20Flutter%20%7C%20AI%2FML%20Developer&descSize=20&descAlignY=58&descColor=aef" width="100%"/>
-</div>
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg">
-  </picture>
-</div>
+# Aditya Magar
 
-<div align="center">
-  <a href="https://github.com/Aditya290605">
-    <img src="https://komarev.com/ghpvc/?username=Aditya290605&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views Badge">
-  </a>
-  <a href="https://github.com/Aditya290605?tab=followers">
-    <img src="https://img.shields.io/github/followers/Aditya290605?label=Followers&style=for-the-badge&color=blue" alt="Followers">
-  </a>
-  <a href="https://github.com/Aditya290605?tab=stars">
-    <img src="https://img.shields.io/github/stars/Aditya290605?label=Total%20Stars&style=for-the-badge&color=yellow" alt="Total Stars">
-  </a>
-</div>
+**Associate Software Engineer** · Backend, AI Systems & Flutter
+
+<p>
+  <a href="https://portfolio-qotc.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/aditya-magar-3b3b602b3/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=58A6FF" alt="LinkedIn" /></a>
+  <a href="mailto:magaraditya2911@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+</p>
 
 <br>
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="75%">
-</div>
+<table>
+  <tr>
+    <td align="center" width="25%"><b>2K+</b><br><sub>Google Play Users</sub></td>
+    <td align="center" width="25%"><b>AIR 6</b><br><sub>IIT Madras Hackathon (2,000+ teams)</sub></td>
+    <td align="center" width="25%"><b>Top 5</b><br><sub>GECA Hackathon Finalist</sub></td>
+    <td align="center" width="25%"><b>2nd Rank</b><br><sub>MSBTE Diploma CSE</sub></td>
+  </tr>
+</table>
 
-<br>
+</div>
 
 ---
 
-## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="40"> About Me
+### Hey, I'm Aditya
 
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=24&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=80&lines=🎯+Full-Stack+%26+Mobile+Developer;🌟+Flutter+Enthusiast+%7C+AI%2FML+Explorer" alt="Typing SVG" />
-</div>
+I build production **Python / FastAPI** backends, **RAG & LLM-integrated systems**, and **Flutter** mobile apps from Mumbai, India.
+
+- **Currently:** Associate Software Engineer at **Sterlite EdIndia Foundation** — Python backend services on AWS, data dashboards & Flutter apps.
+- **Previously:** Flutter Intern at **RevoltroneX** & **Spinacho** · B.Tech CSE, Government College of Engineering, Aurangabad (2026).
+- **Focus:** Clean architecture, low-latency APIs, permission-aware AI systems, and shipping real products.
+
+---
+
+### Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <br>
+      <img src="https://skillicons.dev/icons?i=fastapi&theme=dark" width="44" alt="Beep Job Hub" />
+      <h3><a href="https://github.com/Aditya290605/Beep-Job-Search">Beep Job Hub</a></h3>
+      <p>
+        <a href="https://github.com/Aditya290605/Beep-Job-Search"><img src="https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+        <a href="https://beep-job-hub-524515781472.asia-south1.run.app/"><img src="https://img.shields.io/badge/Live_Demo-1F6FEB?style=flat-square&logo=googlecloud&logoColor=white" alt="Live Demo" /></a>
+        <img src="https://img.shields.io/badge/p95_%3C_200ms-238636?style=flat-square" alt="p95 under 200ms" />
+      </p>
+      <p>Automated fresher job engine syncing <b>237 verified roles</b> from <b>87 employers</b> via 8 public ATS APIs — zero scraping.</p>
+      <p><sub><b>98% LLM accuracy</b> &nbsp;·&nbsp; <b>29 CI tests</b> &nbsp;·&nbsp; <b>2h Cloud Run pipeline</b></sub></p>
+      <br>
+      <img src="https://skillicons.dev/icons?i=python,fastapi,postgresql,gcp,docker&theme=dark" height="28" alt="Beep Job Hub Stack" />
+      <br><br>
+    </td>
+    <td width="50%" valign="top">
+      <br>
+      <img src="https://skillicons.dev/icons?i=azure&theme=dark" width="44" alt="Enterprise Intelligence Copilot" />
+      <h3>Enterprise Intelligence Copilot</h3>
+      <p>
+        <img src="https://img.shields.io/badge/Hit%404_100%25-238636?style=flat-square" alt="Hit Rate 100%" />
+        <img src="https://img.shields.io/badge/MRR_1.00-1F6FEB?style=flat-square" alt="MRR 1.00" />
+        <img src="https://img.shields.io/badge/OWASP_LLM01-8957E5?style=flat-square" alt="OWASP LLM01" />
+      </p>
+      <p>Permission-aware RAG assistant with <b>pre-retrieval JWT RBAC</b>, hybrid BM25 + vector search, and prompt-injection guardrails.</p>
+      <p><sub><b>Pre-retrieval security</b> &nbsp;·&nbsp; <b>0-token refusal gate</b> &nbsp;·&nbsp; <b>Offline + Azure</b></sub></p>
+      <br>
+      <img src="https://skillicons.dev/icons?i=python,fastapi,react,ts,azure,docker&theme=dark" height="28" alt="Enterprise Intelligence Copilot Stack" />
+      <br><br>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <br>
+      <img src="https://play-lh.googleusercontent.com/RV3K6KwKIpqaqRMC-lpC8pnQOrms6_CBx6RcEQtWLyIHa2hRDf1jsnX1jNC9iPWYIO3WO22GVm9VRhFLE4Bf-Ws=s128-br30" width="44" alt="Reel Counter App Icon" />
+      <h3><a href="https://play.google.com/store/apps/details?id=com.a2cstudios.braindrip">Reel Counter</a></h3>
+      <p>
+        <a href="https://play.google.com/store/apps/details?id=com.a2cstudios.braindrip"><img src="https://img.shields.io/badge/Google_Play-161B22?style=flat-square&logo=googleplay&logoColor=3FB950" alt="Google Play" /></a>
+        <img src="https://img.shields.io/badge/1K%2B_Downloads-238636?style=flat-square" alt="1K+ Downloads" />
+      </p>
+      <p>Privacy-first digital wellbeing app counting short-video scrolls fully on-device with daily limits, 7-day trend charts &amp; widgets.</p>
+      <p><sub><b>100% On-Device</b> &nbsp;·&nbsp; <b>Floating Counter</b> &nbsp;·&nbsp; <b>Home Widgets</b></sub></p>
+      <br>
+      <img src="https://skillicons.dev/icons?i=flutter,dart,android&theme=dark" height="28" alt="Reel Counter Stack" />
+      <br><br>
+    </td>
+    <td width="50%" valign="top">
+      <br>
+      <img src="https://play-lh.googleusercontent.com/e9xLJIS34D223b7tj1txZOac9yBlurySITPSHbXuL_lUTR3MS1AU8kCUtu9RRQ7gVvh0CP5z_5Zr-_ZK-WIALg=s128-br30" width="44" alt="Cricket App Icon" />
+      <h3><a href="https://play.google.com/store/apps/details?id=com.a2cstudiosindia.cricket_app">Cricket App</a></h3>
+      <p>
+        <a href="https://play.google.com/store/apps/details?id=com.a2cstudiosindia.cricket_app"><img src="https://img.shields.io/badge/Google_Play-161B22?style=flat-square&logo=googleplay&logoColor=3FB950" alt="Google Play" /></a>
+        <img src="https://img.shields.io/badge/500%2B_Downloads-1F6FEB?style=flat-square" alt="500+ Downloads" />
+      </p>
+      <p>Real-time ball-by-ball cricket scoring app with Firestore cloud sync, Google Sign-In, full score history &amp; live match stats.</p>
+      <p><sub><b>Real-Time Sync</b> &nbsp;·&nbsp; <b>Match Analytics</b> &nbsp;·&nbsp; <b>Organic Growth</b></sub></p>
+      <br>
+      <img src="https://skillicons.dev/icons?i=flutter,dart,firebase&theme=dark" height="28" alt="Cricket App Stack" />
+      <br><br>
+    </td>
+  </tr>
+</table>
 
 <br>
 
-<div align="center">
-  <table border="0">
-    <tr>
-      <td width="50%" valign="top">
-        <img align="center" alt="Coding" width="100%" src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif">
-      </td>
-      <td width="50%" valign="top">
-        <h3>Hi there! I'm <a href="https://github.com/Aditya290605">@Aditya290605</a> 👋</h3>
-
-```yaml
-name: Aditya Magar
-role: Full-Stack & Mobile Developer
-location: India 🇮🇳
-focus:
-  - Flutter & Cross-Platform Apps
-  - AI/ML Integration
-  - Backend Architecture
-  - Scalable Cloud Solutions
-currently_learning:
-  - Advanced Flutter Patterns
-  - Cloud Architecture (AWS)
-  - DevOps & Kubernetes
-mission: >
-  Building intelligent, scalable
-  mobile solutions that matter
-```
-
-**Quick Facts:**
-- 🔥 Passionate **Flutter developer** building production-grade cross-platform apps
-- 🤖 Integrating **AI/ML** into real-world mobile solutions
-- 🛠 Currently crafting **News Apps, Creative AI Projects & Smart Trip Planners**
-- 🎯 Strong focus on **Flutter, Firebase, REST APIs & App UI/UX**
-- 🌱 Always learning, always shipping
-      </td>
-    </tr>
-  </table>
-</div>
+<details>
+<summary><b>▸ Show more projects</b> &nbsp;<sub>(SignBridge · Neo-Route · DailyFlow · Smart Trip Planner)</sub></summary>
 
 <br>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-<br>
-
-## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="35"> Tech Arsenal
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="700">
-
-### 💻 Programming Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,dart,javascript,html,css,kotlin,php&theme=dark" />
-</p>
-
-<details open>
-<summary><b>🔍 Proficiency Levels</b></summary>
-<br>
-
-| Language | Proficiency | Primary Use Cases |
-|----------|-------------|-------------------|
-| ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white) | ⭐⭐⭐⭐⭐ | Flutter / Mobile Apps |
-| ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) | ⭐⭐⭐⭐ | AI/ML · Backend APIs |
-| ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) | ⭐⭐⭐⭐ | Web · Node.js |
-| ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white) | ⭐⭐⭐ | Android · Backend |
-| ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white) | ⭐⭐⭐ | DSA · Systems |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <br>
+      <img src="https://skillicons.dev/icons?i=tensorflow&theme=dark" width="44" alt="SignBridge" />
+      <h3><a href="https://github.com/Aditya290605/SignBridge">SignBridge</a></h3>
+      <p>
+        <a href="https://github.com/Aditya290605/SignBridge"><img src="https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+        <img src="https://img.shields.io/badge/Computer_Vision-8957E5?style=flat-square" alt="Computer Vision" />
+      </p>
+      <p>Real-time sign language recognition app powered by computer vision &amp; ML — bridging communication gaps for the deaf community.</p>
+      <br>
+      <img src="https://skillicons.dev/icons?i=flutter,tensorflow,python&theme=dark" height="28" alt="SignBridge Stack" />
+      <br><br>
+    </td>
+    <td width="50%" valign="top">
+      <br>
+      <img src="https://skillicons.dev/icons?i=gcp&theme=dark" width="44" alt="Neo-Route" />
+      <h3><a href="https://github.com/Aditya290605/Neo-Route">Neo-Route</a></h3>
+      <p>
+        <a href="https://github.com/Aditya290605/Neo-Route"><img src="https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+        <img src="https://img.shields.io/badge/Offline_Maps-1F6FEB?style=flat-square" alt="Offline Maps" />
+      </p>
+      <p>Smart routing and navigation app featuring real-time turn-by-turn guidance, custom waypoints, and offline map support.</p>
+      <br>
+      <img src="https://skillicons.dev/icons?i=flutter,dart,gcp&theme=dark" height="28" alt="Neo-Route Stack" />
+      <br><br>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <br>
+      <img src="https://skillicons.dev/icons?i=firebase&theme=dark" width="44" alt="DailyFlow" />
+      <h3><a href="https://github.com/Aditya290605/DailyFlow">DailyFlow</a></h3>
+      <p>
+        <a href="https://github.com/Aditya290605/DailyFlow"><img src="https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+        <img src="https://img.shields.io/badge/Productivity-238636?style=flat-square" alt="Productivity" />
+      </p>
+      <p>Clean daily productivity app for tracking habits, tasks, and routines with seamless real-time cloud sync.</p>
+      <br>
+      <img src="https://skillicons.dev/icons?i=flutter,dart,firebase&theme=dark" height="28" alt="DailyFlow Stack" />
+      <br><br>
+    </td>
+    <td width="50%" valign="top">
+      <br>
+      <img src="https://skillicons.dev/icons?i=flutter&theme=dark" width="44" alt="Smart Trip Planner" />
+      <h3><a href="https://github.com/Aditya290605/smart_trip_planner_flutter">Smart Trip Planner</a></h3>
+      <p>
+        <a href="https://github.com/Aditya290605/smart_trip_planner_flutter"><img src="https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+        <img src="https://img.shields.io/badge/Gemini_AI-8957E5?style=flat-square" alt="Gemini AI" />
+      </p>
+      <p>AI-powered travel itinerary builder generating personalized day-by-day trip plans using the Gemini API and live data.</p>
+      <br>
+      <img src="https://skillicons.dev/icons?i=flutter,dart,gcp&theme=dark" height="28" alt="Smart Trip Planner Stack" />
+      <br><br>
+    </td>
+  </tr>
+</table>
 
 </details>
 
-<br>
+---
+### Tech Stack
 
-### 🚀 Frameworks & Libraries
-<p>
-  <img src="https://skillicons.dev/icons?i=flutter,express,nodejs,flask,fastapi,react&theme=dark" />
-</p>
-
-<br>
-
-### ☁️ Cloud & DevOps
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,firebase,supabase,vercel&theme=dark" />
-</p>
-
-<br>
-
-### 🛠️ Tools & Platforms
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,postman,figma,linux,arduino,gradle,idea,pycharm,stackoverflow&theme=dark" />
-</p>
-
-<br>
-
-### 🗄️ Databases
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,postgresql,redis&theme=dark" />
-</p>
-
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,ts,javascript,dart,java,fastapi,nodejs,flutter,react,postgresql,mongodb,firebase,supabase,azure,gcp,aws,docker,kubernetes,githubactions,git,postman,linux&perline=11&theme=dark" alt="Tech Stack" />
 </div>
 
 <br>
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="400">
-  <div style="margin-top: 15px; padding-top: 15px;">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=2000&pause=1000&color=00D9FF&center=true&vCenter=true&width=435&lines=⭐+Always+learning%2C+always+growing+⭐;💡+Code.+Build.+Deploy.+Repeat.+💡;🚀+Turning+ideas+into+reality+🚀" alt="Typing SVG" />
-  </div>
-</div>
+- **Languages:** Python, SQL, TypeScript, JavaScript, Dart, Java, C++
+- **Backend & Data:** FastAPI, Pydantic, PostgreSQL (GIN FTS), MongoDB, ChromaDB, Firebase, Supabase, Node.js
+- **AI & Cloud:** RAG, Hybrid Search (BM25 + Vector), Gemini API, Azure AI, GCP (Cloud Run, Cloud SQL), AWS, Docker, GitHub Actions
+- **Mobile & Frontend:** Flutter, React, Clean Architecture, pytest
 
-<br>
+---
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-<br>
-
-## 🏅 Achievements & Highlights
+### GitHub Activity
 
 <div align="center">
 
-<table>
-  <tr>
-    <td align="center" width="25%">
-      <img src="https://img.icons8.com/fluency/64/trophy.png" width="48"/><br>
-      <b>🥇 AIR 6 – IIT Madras Hackathon</b><br>
-      <sub>Ranked <b>6th nationally</b> out of 2000+ competing teams</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="https://img.icons8.com/fluency/64/medal.png" width="48"/><br>
-      <b>🏅 Top 5 Finalist – GECA Hackathon</b><br>
-      <sub>Selected among the <b>top 5 teams</b> at GECA's flagship hackathon</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="https://img.icons8.com/fluency/64/google-play.png" width="48"/><br>
-      <b>📲 100+ Play Store Downloads</b><br>
-      <sub>Shipped a real app with <b>100+ downloads</b> on Google Play Store</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="https://img.icons8.com/fluency/64/source-code.png" width="48"/><br>
-      <b>🛠️ 15+ Projects Shipped</b><br>
-      <sub>Real-world mobile apps, AI tools & backend services in production</sub>
-    </td>
-  </tr>
-</table>
-
-<br>
-
-### 🎖️ Milestone Badges
-
-![Flutter](https://img.shields.io/badge/Flutter_Dev-Expert-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![AI/ML](https://img.shields.io/badge/AI%2FML-Enthusiast-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-Power_User-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Open Source](https://img.shields.io/badge/Open_Source-Contributor-3DDC84?style=for-the-badge&logo=github&logoColor=white)
-![Full Stack](https://img.shields.io/badge/Full_Stack-Builder-6C63FF?style=for-the-badge&logo=stackshare&logoColor=white)
-
-</div>
-
-<br>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-<br>
-
-## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="35"> GitHub Analytics
-
-<div align="center">
-
-  <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="100">
-
-### 📊 Performance Metrics
-
-<table align="center">
-  <tr>
-    <td align="center" width="50%">
-      <img src="https://github-readme-stats-zeta-ashy-94.vercel.app/api?username=Aditya290605&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true" />
-      <br><br>
-      <img src="https://github-readme-stats-zeta-ashy-94.vercel.app/api/top-langs/?username=Aditya290605&layout=compact&theme=radical&hide_border=true&langs_count=8" />
-    </td>
-    <td align="center" width="50%">
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=Aditya290605&theme=radical&hide_border=true" />
-      <br><br>
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Aditya290605&theme=radical" />
-    </td>
-  </tr>
-</table>
-
-<br>
-
-### 📈 Contribution Graph
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Aditya290605&theme=react-dark&bg_color=0D1117&color=00D9FF&line=00D9FF&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
-
-<br>
-
-### 🏆 GitHub Trophies
-
-<img src="https://github-profile-trophy.vercel.app/?username=Aditya290605&theme=radical&no-frame=true&no-bg=false&margin-w=6&row=2&column=4" width="100%" alt="GitHub Trophies" />
-
-</div>
-
-<br>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-<br>
-
-## <img src="https://media.giphy.com/media/WFZvB7VIXBgiz3oDXE/giphy.gif" width="35"> Featured Projects
-
-<div align="center">
-
-<img src="https://user-images.githubusercontent.com/74038190/212284136-03988914-d899-44b4-b1d9-4eeccf656e44.gif" width="700">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg">
+  <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg">
+</picture>
 
 <br><br>
 
-### 🚀 Spotlight Projects
-
-<table align="center">
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🔥 Latest Drop</h3>
-      <div align="center">
-        <a href="https://github.com/Aditya290605/DailyFlow">
-          <img src="https://github-readme-stats-zeta-ashy-94.vercel.app/api/pin/?username=Aditya290605&repo=DailyFlow&theme=radical&hide_border=true" alt="DailyFlow" />
-        </a>
-        <br><br>
-        <p>
-          <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-          <img src="https://img.shields.io/badge/Productivity-00D9FF?style=for-the-badge" />
-          <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-        </p>
-        <p><sub>A smart daily productivity app that helps you track habits, tasks, and routines with a clean Flutter UI.</sub></p>
-      </div>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🤖 AI-Powered</h3>
-      <div align="center">
-        <a href="https://github.com/Aditya290605/SignBridge">
-          <img src="https://github-readme-stats-zeta-ashy-94.vercel.app/api/pin/?username=Aditya290605&repo=SignBridge&theme=radical&hide_border=true" alt="SignBridge" />
-        </a>
-        <br><br>
-        <p>
-          <img src="https://img.shields.io/badge/AI%2FML-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-          <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-          <img src="https://img.shields.io/badge/Accessibility-3DDC84?style=for-the-badge" />
-        </p>
-        <p><sub>Real-time sign language recognition app using computer vision & ML — bridging communication gaps for the deaf community.</sub></p>
-      </div>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🗺️ Most Starred</h3>
-      <div align="center">
-        <a href="https://github.com/Aditya290605/Neo-Route">
-          <img src="https://github-readme-stats-zeta-ashy-94.vercel.app/api/pin/?username=Aditya290605&repo=Neo-Route&theme=radical&hide_border=true" alt="Neo-Route" />
-        </a>
-        <br><br>
-        <p>
-          <img src="https://img.shields.io/badge/Maps-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white" />
-          <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-          <img src="https://img.shields.io/badge/Navigation-00D9FF?style=for-the-badge" />
-        </p>
-        <p><sub>Smart routing app with real-time navigation, custom waypoints & offline map support.</sub></p>
-      </div>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">✈️ AI Trip Planner</h3>
-      <div align="center">
-        <a href="https://github.com/Aditya290605/smart_trip_planner_flutter">
-          <img src="https://github-readme-stats-zeta-ashy-94.vercel.app/api/pin/?username=Aditya290605&repo=smart_trip_planner_flutter&theme=radical&hide_border=true" alt="Smart Trip Planner" />
-        </a>
-        <br><br>
-        <p>
-          <img src="https://img.shields.io/badge/AI-FF6F00?style=for-the-badge&logo=openai&logoColor=white" />
-          <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-          <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=google&logoColor=white" />
-        </p>
-        <p><sub>AI-powered itinerary builder that creates personalized trip plans using Gemini API + real-time data.</sub></p>
-      </div>
-    </td>
-  </tr>
-</table>
-
-<br>
-
-### 💼 What I Build
-
 <table>
   <tr>
-    <td align="center" width="33%">
-      <img src="https://img.icons8.com/fluency/96/flutter.png" width="52"/><br>
-      <b>Cross-Platform Apps</b><br>
-      <sub>Production Flutter apps with pixel-perfect UI for iOS & Android</sub>
+    <td align="center" width="50%">
+      <img src="https://github-readme-stats-zeta-ashy-94.vercel.app/api?username=Aditya290605&show_icons=true&count_private=true&include_all_commits=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&border_color=30363D&border_radius=8" alt="GitHub Stats" />
     </td>
-    <td align="center" width="33%">
-      <img src="https://img.icons8.com/fluency/96/artificial-intelligence.png" width="52"/><br>
-      <b>AI/ML Integration</b><br>
-      <sub>Computer vision, NLP, and generative AI baked into mobile apps</sub>
-    </td>
-    <td align="center" width="33%">
-      <img src="https://img.icons8.com/fluency/96/api.png" width="52"/><br>
-      <b>Scalable Backends</b><br>
-      <sub>REST APIs, Firebase, and cloud services powering real apps</sub>
+    <td align="center" width="50%">
+      <img src="https://streak-stats.demolab.com?user=Aditya290605&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E&border_radius=8" alt="GitHub Streak" />
     </td>
   </tr>
 </table>
 
-</div>
+<img src="https://github-readme-stats-zeta-ashy-94.vercel.app/api/top-langs/?username=Aditya290605&layout=compact&langs_count=8&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&border_color=30363D&border_radius=8" alt="Top Languages" />
 
-<br>
+<br><br>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Aditya290605&bg_color=0D1117&color=8B949E&title_color=58A6FF&line=58A6FF&point=F0F6FC&area=true&area_color=58A6FF&border_color=30363D&custom_title=Contribution%20Activity" width="100%" alt="Contribution Graph" />
 
-<br>
+<br><br>
 
-## <img src="https://media.giphy.com/media/gJv7K7xs9ziGbNT9ZR/giphy.gif" width="30"> What I'm Learning
-
-<div align="center">
-
-  <img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" width="100">
-
-  <br><br>
-
-  ### 📚 Current Learning Path
-
-  <table>
-    <tr>
-      <td align="center" width="25%">
-        <img src="https://skillicons.dev/icons?i=flutter&theme=dark" /><br>
-        <sub><b>Advanced Flutter</b></sub><br>
-        <sub>State management, animations, performance</sub>
-      </td>
-      <td align="center" width="25%">
-        <img src="https://skillicons.dev/icons?i=docker&theme=dark" /><br>
-        <sub><b>Docker</b></sub><br>
-        <sub>Containerizing Flutter & backend apps</sub>
-      </td>
-      <td align="center" width="25%">
-        <img src="https://skillicons.dev/icons?i=kubernetes&theme=dark" /><br>
-        <sub><b>Kubernetes</b></sub><br>
-        <sub>Orchestrating scalable microservices</sub>
-      </td>
-      <td align="center" width="25%">
-        <img src="https://skillicons.dev/icons?i=aws&theme=dark" /><br>
-        <sub><b>AWS Cloud</b></sub><br>
-        <sub>Serverless, EC2, S3, Lambda</sub>
-      </td>
-    </tr>
-  </table>
-
-  <br>
-
-  ### 🎯 2026 Goals
-
-  | Goal | Status |
-  |------|--------|
-  | 🚀 Ship 5+ production apps | 🔄 In Progress |
-  | 🤝 Contribute to 10+ open source projects | 🔄 In Progress |
-  | ☁️ AWS Certified Developer | 📅 Planned |
-  | 📦 Publish a popular Flutter package | 📅 Planned |
-  | 🏗️ Master DevOps & Cloud Architecture | 📅 Planned |
+<img src="https://github-profile-trophy-eight.vercel.app/?username=Aditya290605&theme=gitdimmed&no-frame=true&no-bg=true&margin-w=8&margin-h=8&row=1&column=7" width="100%" alt="GitHub Trophies" />
 
 </div>
 
 <br>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-<br>
-
-## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="30"> Let's Connect
-
 <div align="center">
-
-  <img src="https://user-images.githubusercontent.com/74038190/212284126-13e5a61e-9b97-4a5f-8b52-01405c5ad870.gif" width="700">
-
-  <br><br>
-
-  ### 📫 Reach Out
-
-  <p>
-    <a href="https://www.linkedin.com/in/aditya-magar-3b3b602b3/" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-    </a>
-    <a href="mailto:magaraditya2911@gmail.com" target="_blank">
-      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-    </a>
-    <a href="https://github.com/Aditya290605" target="_blank">
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-    </a>
-    <a href="#" target="_blank">
-      <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter">
-    </a>
-    <a href="#" target="_blank">
-      <img src="https://img.shields.io/badge/Dev.to-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white" alt="Dev.to">
-    </a>
-  </p>
-
-  <br>
-
-  ### 💬 Ask Me About
-
-  <p>
-    <img src="https://img.shields.io/badge/-Flutter%20Development-02569B?style=flat-square&logo=flutter&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Mobile%20App%20Design-4285F4?style=flat-square&logo=android&logoColor=white" />
-    <img src="https://img.shields.io/badge/-API%20Integration-009688?style=flat-square&logo=fastapi&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
-    <img src="https://img.shields.io/badge/-AI%2FML-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Open%20Source-3DDC84?style=flat-square&logo=github&logoColor=white" />
-  </p>
-
-  <br>
-
-  ### 💼 Open For
-
-  <table>
-    <tr>
-      <td align="center">
-        <img src="https://img.icons8.com/color/48/collaboration.png"/><br>
-        <b>Collaborations</b>
-      </td>
-      <td align="center">
-        <img src="https://img.icons8.com/color/48/open-source.png"/><br>
-        <b>Open Source</b>
-      </td>
-      <td align="center">
-        <img src="https://img.icons8.com/color/48/internship.png"/><br>
-        <b>Internships</b>
-      </td>
-      <td align="center">
-        <img src="https://img.icons8.com/color/48/puzzle-matching.png"/><br>
-        <b>Freelance Work</b>
-      </td>
-    </tr>
-  </table>
-
-</div>
-
-<br>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-<br>
-
-## <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="30"> Support My Work
-
-<div align="center">
-
-  <p>If you find my projects useful, consider buying me a coffee! ☕</p>
-
-  <a href="https://www.buymeacoffee.com/yourusername" target="_blank">
-    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="50" width="180">
-  </a>
-
-  <br><br>
-
-  ### ⭐ Star My Repositories
-
-  <p>If you find something useful, a ⭐ goes a long way!</p>
-
-  <img src="https://img.shields.io/github/stars/Aditya290605?style=social" alt="GitHub Stars">
-
-</div>
-
-<br>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-<br>
-
-<div align="center">
-
-  ## Thanks for visiting! <img src="https://user-images.githubusercontent.com/74038190/212284087-818a3f9c-a9ce-4601-a696-9924e6ef8a6d.gif" width="30px" alt="waving hand">
-
-  <img src="https://media.giphy.com/media/3o7abKhOpu0NwenH3O/giphy.gif" width="400" alt="Thanks for Visiting!">
-
-  <br><br>
-
-  ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&random=false&width=600&lines=Feel+free+to+connect+with+me;Always+learning%2C+always+growing;Let's+collaborate+on+something+awesome!;Building+the+future%2C+one+commit+at+a+time)
-
-  <br>
-
-  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="200">
-
-  <br>
-
-  ### 📊 This Week I Spent My Time On
-
-  <!--START_SECTION:waka-->
-  <!--END_SECTION:waka-->
-
-  <br>
-
-  <p>
-    <img src="https://img.shields.io/badge/Made%20with-❤️-red?style=for-the-badge" />
-    <img src="https://img.shields.io/badge/Powered%20by-Coffee%20☕-brown?style=for-the-badge" />
-    <img src="https://img.shields.io/badge/Built%20with-Passion-orange?style=for-the-badge" />
-  </p>
-
-  <br>
-
-  **"The only way to do great work is to love what you do."** — Steve Jobs
-
-  <br>
-
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F6FEB&height=130&section=footer&text=Let%27s%20Build%20Something%20Great&fontSize=22&fontColor=E6EDF3&fontAlignY=64&desc=Backend%20%C2%B7%20AI%20Systems%20%C2%B7%20Flutter%20%C2%B7%20Mumbai%2C%20India&descSize=13&descColor=8B949E&descAlignY=84" width="100%" alt="Footer" />
 </div>
